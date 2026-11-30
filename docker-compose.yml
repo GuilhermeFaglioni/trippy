@@ -2,7 +2,7 @@ name: trippy
 
 services:
   postgres:
-    image: postgres:17@sha256:b8faeff7712663c2773a190181e1246e37e364b887611c04658c28b44e2408fe
+    image: postgres:17@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9
     environment:
       POSTGRES_USER: trippy
       POSTGRES_PASSWORD: trippy
